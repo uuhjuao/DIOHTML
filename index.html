@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto HTML Semântico - DIO</title>
+</head>
+
+<body>
+    <header>
+        <h1>Praticando o Conteúdo HTML Semântico</h1>
+        <hr>
+        <h2>Tags HTML5</h2>
+        <nav>
+            <ul>
+                <li><a href="#mudança">Mudança HTML5</a></li>
+                <li><a href="#tagsestruturais">Tags Estruturais</a></li>
+                <li><a href="#seção"> Tags de Seção</a></li>
+                <li><a href="#citações">Tags de Citações</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="mudança">
+            <h2>Mudança HTML4 para HTML5</h2>
+            <p>As principais mudanças do <i>HTML4</i> para o <i>HTML5</i> foram pensadas para deixar o HTML mais
+                semântico, moderno e
+                integrado com novas tecnologias (vídeo, áudio, responsividade, etc.). Vou organizar em 5 pontos
+                principais para ficar claro:
+            </p>
+
+            <ul>
+                <li> &lt;Header&gt; - cabeçalho com legenda</li>
+                <li> &lt;Nav&gt; - área de navegação</li>
+                <li> &lt;Section&gt; - seção de conteúdo</li>
+                <li> &lt;Article&gt; - conteúdo independente</li>
+                <li> &lt;Aside&gt; - contedúdo lateral ou complementar</li>
+                <li> &lt;Footer&gt; - rodapé da página ou seção</li>
+                <li> &lt;Main&gt; - conteúdo principal da página</li>
+                <li> &lt;Figure&gt; e &lt;Figcaption&gt; - Imagens com legendas</li>
+            </ul>
+        </section>
+
+        <section id="tagsestruturais">
+            <h2 id="tagsestruturais">Tags Estruturais</h2>
+            <p>Anteriormente o layout das páginas HTML eram formadas por &lt;divs&gt; o que dificultava a leitura e
+                identificação pelo <mark>webscrapping (sitema de leitura de páginas HTML do google)</mark> e
+                consequentemente prejudicava o SEO do site. A atualização do HTML5 trouxe novas tags estruturais para as
+                páginas, algumas mencionadas no tópico anterior. Observe a imagem abaixo comparando a estrutra de
+                páginas HTML4 e HTML5:
+
+            <figure>
+                <img src="html4vshtml5.png" width="600" alt="comparação da estrutura HTML4 e HTML5">
+                <figcaption><small>Comparação entre a estrutura  HTML<sup>4</sup> e estrutura HTML<sup>5</sup></small></figcaption>
+            </figure>
+        </section>
+
+        <section id="seção">
+            <h2>Tags de Seção</h2>
+            <p>As tags de seção que nos foi apresentada durante as aulas foram &lt;section&gt;, &lt;aside&gt;,
+                &lt;nav&gt;</p>
+
+            <h3>&lt;section&gt;</h3>
+            <p> Uma lista de resultados de pesquisa. São seções de informações, por exemplo, ao pesquisar na olx 'casas para alugar' uma lista de várias casas irá aparecer, cada item dessa lista é uma &lt;section&gt;. Por exemplo: 
+            </p>
+            
+            <ul>
+                <li> &lt;section&gt; Casa de 3 quartos; Coroado; 1500 &lt;section&gt;</li>
+                <li> &lt;section&gt; Casa de 1 quarto; Cidade Nova; 300 &lt;section&gt;</li>
+                <li> &lt;section&gt; Casa com 3 quatros, varando, piscina; Coroado; 2200 &lt;section&gt;</li>
+            </ul>
+
+            <p><u>OBS Não use a &lt;section&gt; como um container genérico; para isso que a &lt;div&gt; serve, especialmente quando a seção é apenas com propósito de estilização.</u></p>
+            
+             <h3>&lt;aside&gt;</h3>
+             <p>Funciona como uma &lt;section&gt; porém ela trás um conteúdo que não tem relação com o conteúdo principal ( lista de casas pra alugar). Ex: Ela pode ser usada para receber um anúncio de um carro que está à venda. Ela é separada do conteúdo principal.</p>
+
+             <h3>&lt;nav&gt;</h3>
+             <p>A tag &lt;nav&gt; é um elemento <strong>HTML semântico</strong> que serve para agrupar um conjunto de links de navegação. Ela diz para o navegador, mecanismos de busca e leitores de tela que aqueles links têm a função de guiar o usuário por partes importantes do site ou da própria página. Confira a estrutura de uma &lt;nav&gt; abaixo:</p>
+
+             <picture>
+                <source srcset="estruturadonav.png" media="(min-width: 800px)">
+                <img src="exemplonav.png" alt="exemplo de estrutura de uma <nav>">
+             </picture>
+        </section>
+
+        <section id="citações">
+            <h2>Tag de Citações</h2>
+            <p>As tags de citação mencionadas em aulas foram 3:</p>
+            
+            <h4>Tag &lt;bockquote&gt;</h4>
+            <p>
+                <ul>
+                <li>Serve para citações longas ou trechos vindos de outra fonte.</li>
+                <li>Normalmente é usado para frases ou parágrafos inteiros que você quer destacar como citação.</li>
+                <li>O navegador costuma aplicar uma indentação (recuo) automaticamente.</li>
+                <li>Pode ter o atributo cite para indicar de onde veio a citação.</li>
+               </ul>
+               Ex:
+               <blockquote cite="https://www.w3.org/TR/html52/">
+                 <abbr title="dentro desse texto tem o link da citação"> O HTML é a linguagem de marcação padrão para criação de páginas web.</abbr> 
+               </blockquote>
+            </p>
+            
+            <h4>Tag &lt;q&gt;</h4>
+            
+            <p>
+            Ele também faz uma citação, mas não quebra linhas como o &lt;bockquote&gt;. Ele também aceita o uso do &lt;cite&gt; para mostrar a fonte daquela citação. A tag &lt;q&gt; é usada para marcar citações curtas feitas dentro de um parágrafo ou frase.
+            Quando aplicada, o navegador insere automaticamente aspas ao redor do texto citado, sem que você precise digitá-las. Ela é útil para destacar falas, trechos de livros ou frases curtas vindas de outra pessoa ou fonte, mantendo o significado semântico para leitores de tela e mecanismos de busca.
+            Ao contrário do &lt;bockquote&gt;, que é usado para citações mais longas e em bloco, o &lt;q&gt; é indicado para trechos rápidos que fazem parte de uma linha de texto contínua.
+            </p>
+              Para mais informações, acesse o  guia completo sobre a tag &lt;q&gt;
+             <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/q">guiacompleto</a>.
+
+             <h4>Tag &lt;article&gt;</h4>
+             <p>A tag &lt;article&gt; é um elemento semântico do HTML<sub>5</sub> usado para marcar um conteúdo independente e autocontido — ou seja, um bloco que faz sentido por si só, mesmo se for separado do restante da página.</p>
+             <ol>Confira as <del> 3 principais</del> características abaixo sobre a tag:
+                <li>Deve conter um conteúdo que possa ser distribuído ou reutilizado isoladamente.</li>
+                <li>Pode conter outros elementos HTML dentro dele, como &lt;header&gt;, &lt;p&gt;, &lt;img&gt;, &lt;section&gt;, etc.</li>
+                <li>Pode ser aninhado (um &lt;article&gt; dentro de outro &lt;article&gt;), por exemplo, para comentários dentro de um post.</li>
+             </ol>
+        </section>
+
+        <aside>
+            <h5>Considerações Finais</h5>
+            <p>Não dei o meu melhor na criação desse projeto para o desafio, pois cheguei recentemente de viagem. Estava em um curso de 28 de formação espiritual que teve início no mês de Julho na sede da igreja  <q>Tenrikyo no Dendotyo</q>, São Paulo, Bauru.</p>
+        </aside>
+
+        <article>
+           <h1><font color="blue" >DENDOTYO NO BRASIL</font></h1>
+           <h2>SEDE MISSIONÁRIA DA IGREJA TENRIKYO NO BRASIL</h2>
+           <p> A Sede Missionária (Dendotyo) da Igreja Tenrikyo no Brasil está localizada no município de Bauru, cidade da região noroeste do Estado de São Paulo.</p>
+           <p>Esta é a história da caminhada de suor e lágrima do 1º Primaz, reverendo Chujiro Otake e de todos os mestres antecessores. E também de todos os fiéis do Caminho do Brasil, que vieram até os dias de hoje dando continuidade à fé.</p>
+           <p>É a imensa razão da proteção de Deus-Parens e Oyassama e do caloroso amor dos sucessivos Shimbashiras.</p>
+
+           <del><p>A Tenrikyo, apesar de ser uma religião relativamente recente (fundada no Japão no século XIX), muitas vezes é mal interpretada. Aqui vai uma lista clara do que ela não é:</p>
+           <ul>
+            <li>Não é uma seita secreta – sua doutrina é aberta e ensinada publicamente.</li>
+            <li>Não é ligada a cultos obscuros ou práticas ocultistas – sua base é espiritualidade positiva e altruísmo.</li>
+            <li>Não é uma subdivisão do budismo ou do cristianismo – embora compartilhe valores universais de amor e compaixão, possui seus próprios ensinamentos e origem.</li>
+           </ul>
+           </del>
+        </article>
+        <br>
+ 
+
+        <footer>
+        <h6>Rodapé da página</h6>
+         <p>2025 João Vitor. Todos os direitos reservados</p>
+         <p><address>Rua Beija Flor, 665 - Centro, Curitiba</address></p>
+         <nav>
+            <ul> Todos os links usados nessa página
+                <li>Guia Completo sobre tag &lt;q&gt; 
+            <a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/q">guiacompleto</a>.
+                </li>
+            </ul>
+         </nav>
+        </footer>
+    </main>
+</body>
+
+</html>
